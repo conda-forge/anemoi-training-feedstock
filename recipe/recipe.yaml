@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.18.1"
+  version: "0.19.0"
 
 package:
   name: anemoi-training
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/anemoi-training/anemoi_training-${{ version }}.tar.gz
-  sha256: 63f0cc461dff32d81ffd64c176e0f67b8a5cb20f0f71b39ec6ee85cf5b544b97
+  sha256: 7b637af2f1bd766e2a4a354996af46a8dc1a2fdd5e00b6a203968e21de360ed4
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
